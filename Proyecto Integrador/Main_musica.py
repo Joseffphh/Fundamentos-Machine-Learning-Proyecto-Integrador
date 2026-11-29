@@ -485,7 +485,7 @@ if not np.isnan(estadistico):
 # 11. GRÁFICAS
 # 11.1 Exactitud por ejecución.
 # Cada punto se refiere a una partición específica del dataset.
-resultados.plot(marker="o", figsize=(12, 5))
+resultados.plot(marker="o",figsize=(12, 5))
 
 plt.title("Exactitud por ejecución")
 plt.xlabel("Ejecución")
